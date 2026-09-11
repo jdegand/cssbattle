@@ -126,3 +126,4 @@
 - [CSS Generators](https://css-generators.com/) - A wide range of CSS generators to make your developer's life easier!
 - [CSS Battle Toolbox](https://github.com/evanliomain/css-battle-toolbox) - A set of tools for CSSBattle, directly in the battle interface.
 - [artlung-cssbattle-plugins](https://github.com/artlung/artlung-cssbattle-plugins)
+- [Blog](https://vale.rocks/posts/css-relics) - CSS Curiosities of the Past
