@@ -1,6 +1,6 @@
 # CSSBattle Solutions
 
-**Note**: I have stopped doing the daily battle. I completed every daily CSSBattle from 6/28/23 to 1/1/25.
+**Note**: I completed every daily battle from 6/28/23 to 1/1/25.
 
 ## Thoughts
 
@@ -44,10 +44,8 @@
 - [CSSBattle](https://www.cssbattle.dev)
 - [CSSBattle Previewer](https://cssutils.com/cssbattle-previewer/)
 - [Github](https://github.com/cssbattle/forum) - CSSBattle Forum
-- [Github](https://malcolmkiano.github.io/clip-path-generator/) - clip path generator
 - [Github](https://yqnn.github.io/svg-path-editor/) - SVG path editor
 - [CSS Tricks](https://css-tricks.com/the-shapes-of-css/) - shapes of CSS
-- [Paulund](https://paulund.co.uk/how-to-create-different-shapes-in-css) - CSS shapes
 - [Stack Overflow](https://stackoverflow.com/questions/22406661/how-to-make-one-circle-inside-of-another-using-css) - circle inside another circle
 - [Stack Overflow](https://stackoverflow.com/questions/30711203/how-do-i-create-a-teardrop-in-html) - teardrop
 - [Stack Overflow](https://stackoverflow.com/questions/56864210/how-to-change-intersection-color-in-venn-diagram) - intersection color in venn diagram
@@ -59,7 +57,6 @@
 - [RipTutorial](https://riptutorial.com/css/example/8071/3d-cube) - 3D cube
 - [Codepen](https://codepen.io/ooo/pen/QomVgY) - 3D rectangle shape
 - [Stack Overflow](https://stackoverflow.com/questions/22415651/half-circle-with-css-border-outline-only) - half circle with css border
-- [CSS Tricks](https://css-tricks.com/forums/topic/how-to-make-curve-line/) - make a curved line
 - [JS Fiddle](http://jsfiddle.net/awayF/490/) - CSS checkmark
 - [Codepen](https://codepen.io/gliesche/pen/ZQyPeV) - CSS checkmark
 - [Stack Overflow](https://stackoverflow.com/questions/40386130/how-to-create-parallelograms-divs) - Parallelograms
@@ -95,7 +92,6 @@
 - [Github](https://nikitahl.github.io/svg-circle-progress-generator) - SVG circle progress generator
 - [Stack Overflow](https://stackoverflow.com/questions/13059190/html5-css3-circle-with-partial-border) - HTML5 CSS3 circle with partial border
 - [Stack Overflow](https://stackoverflow.com/questions/17285514/is-it-possible-to-make-a-squiggly-line) - squiggly line
-- [singhak](https://singhak.in/draw-half-and-quarter-circle-with-css/#3_Quarter-Circle_with_CSS) - quarter circle with CSS
 - [Stack Overflow](https://stackoverflow.com/questions/50598433/create-a-two-color-circle) - create a two color circle
 - [Stack Overflow](https://stackoverflow.com/questions/20803489/draw-a-curve-with-css) - draw a curve with CSS
 - [Abobe](https://color.adobe.com/create/image-gradient) - image gradient
@@ -112,7 +108,6 @@
 - [LogRocket Blog](https://blog.logrocket.com/how-to-create-yin-yang-symbol-pure-css) - yin yang symbol pure CSS
 - [Codepen](https://codepen.io/AdamSSenniN/pen/xZpaow) - how to create yin yang symbol pure CSS
 - [Blog](https://alvaromontoro.com/blog/67970/drawing-a-triangle-with-css) - drawing a triangle with CSS
-- [Useful Angle](https://usefulangle.com/post/333/css-triangle) - CSS triangle
 - [Github](https://github.com/w3c/csswg-drafts/issues/7103) - box shadow and border-radius doesn't always look right
 - [Stack Overflow](https://stackoverflow.com/questions/22352311/how-do-i-draw-a-diagonal-div) - how do I draw a diagonal div
 - [CSS Tricks](https://css-tricks.com/a-css-golfing-exercise/) - a CSS golfing exercise
@@ -120,7 +115,6 @@
 - [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting) - CSS Nesting
 - [Medium](https://kswanie21.medium.com/slanted-background-with-clip-path-css-property-584b5564a533) - slanted background with clip path
 - [Stack Overflow](https://stackoverflow.com/questions/18496383/tapered-div-using-css) - tapered div using CSS
-- [Play CSS](https://playcss.app/) - CSSBattle Knockoff Play CSS
 - [Codepen](https://codepen.io/adamlaki/pen/JxJwwB/) - CSS triangle clip paths
 - [Stack Overflow](https://stackoverflow.com/questions/16263358/quarter-of-a-ring-with-css-and-html) - quarter of a ring with css and html
 - [CSS Generators](https://css-generators.com/) - A wide range of CSS generators to make your developer's life easier!
